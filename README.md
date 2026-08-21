@@ -1,3 +1,5 @@
+
+
 # Current Condition
 
 A retro CRT-style weather terminal with a rotating 3D globe, live weather data, news ticker, internet radio, and mini arcade games.
@@ -25,6 +27,8 @@ go run server.go
 ```
 
 Then visit http://localhost:8000
+
+The server creates `crt-weather.db` in the current directory on first run.
 
 ## Controls
 
